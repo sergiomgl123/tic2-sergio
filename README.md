@@ -1,6 +1,6 @@
 # Portafolio Digital de TIC II
 
-**Alumno/a:** [Tu Nombre y Apellidos]  
+**Alumno/a:** [Sergio Manuel Garcia Lopez]  
 **Curso:** 2º de Bachillerato | **Asignatura:** TIC II  
 
 ## Presentación
